@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Algorithm Visualizer</title>
+<link rel="stylesheet" href="p2.css">
+</head>
+
+<body class="light">
+
+<h2>Algorithm Visualizer</h2>
+
+<div class="controls">
+
+<select id="algo">
+<option value="dfs">DFS</option>
+<option value="bfs">BFS</option>
+<option value="dijkstra">Dijkstra</option>
+<option value="prim">Prim</option>
+<option value="kruskal">Kruskal</option>
+</select>
+
+<button onclick="start()">Start</button>
+
+<label>Speed</label>
+<input type="range" id="speed" min="50" max="1000" value="300">
+
+<button onclick="toggleTheme()">Theme</button>
+
+</div>
+
+<svg id="graph" width="800" height="500"></svg>
+
+<script src="p3.js"></script>
+</body>
+</html>
